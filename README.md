@@ -1,5 +1,7 @@
 # Dekoor Furniture – Landing Page
 
+Deploy: https://skwn-frontend-dev-a-gilang-liswiyan.vercel.app/
+
 Landing page sederhana untuk brand furniture, dibuat dengan HTML murni, Tailwind CSS (CDN), jQuery, Font Awesome, AOS (animate on scroll), dan sedikit CSS tambahan.
 
 ## 1. Kebutuhan Awal
