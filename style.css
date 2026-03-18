@@ -1,0 +1,6 @@
+     #best-seller-track {
+            scrollbar-width: none;
+        }
+        #best-seller-track::-webkit-scrollbar {
+            display: none;
+        }
